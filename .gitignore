@@ -1,0 +1,73 @@
+# Logs
+logs
+*.log
+# Node dependencies
+/node_modules/
+
+# Vite / build output
+/dist/
+/build/
+/.vite/
+
+# Local env files
+.env
+.env.local
+.env.*.local
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+logs/
+*.log
+
+# Test coverage
+/coverage/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDEs
+.vscode/
+.idea/
+*.sublime-workspace
+
+# Misc cache
+.cache/
+.parcel-cache/
+.next/
+/.pnp/
+/.turbo/
+
+# eslint cache
+.eslintcache
+
+# archives and packages
+*.tgz
+*.zip
+
+# local npmrc
+.npmrc
+
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
