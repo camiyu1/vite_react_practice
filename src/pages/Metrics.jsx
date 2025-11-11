@@ -22,7 +22,7 @@ export default function Metrics() {
   return (
     <div>
       <h2>Metrics</h2>
-      <div style={{ width: "100%", height: 300 }}>
+      <div className="chart-wrapper">
         <ResponsiveContainer>
           <LineChart
             data={data}

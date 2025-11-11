@@ -7,25 +7,25 @@ export default function Settings() {
   return (
     <div>
       <h2>Settings</h2>
-      <form onSubmit={(e) => e.preventDefault()} style={{ maxWidth: 520 }}>
-        <div style={{ marginBottom: 12 }}>
-          <label style={{ display: "block", marginBottom: 6 }}>Name</label>
+      <form onSubmit={(e) => e.preventDefault()} className="settings-form">
+        <div className="form-field">
+          <label className="form-label">Name</label>
           <input
+            className="input"
             value={name}
             onChange={(e) => setName(e.target.value)}
-            style={{ width: "100%", padding: 8 }}
           />
         </div>
-        <div style={{ marginBottom: 12 }}>
-          <label style={{ display: "block", marginBottom: 6 }}>Email</label>
+        <div className="form-field">
+          <label className="form-label">Email</label>
           <input
+            className="input"
             value={email}
             onChange={(e) => setEmail(e.target.value)}
-            style={{ width: "100%", padding: 8 }}
           />
         </div>
         <div>
-          <button style={{ padding: "8px 14px" }}>Save</button>
+          <button className="btn">Save</button>
         </div>
       </form>
     </div>

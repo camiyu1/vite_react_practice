@@ -92,6 +92,95 @@ body {
   margin: 0 auto;
   padding: 1rem;
   padding-top: calc(var(--nav-height) + 1rem);
+
+  /* nav right (user/logout) */
+  .nav-right button {
+    background: rgba(255, 255, 255, 0.04);
+    border: 1px solid rgba(255, 255, 255, 0.04);
+    color: #e6eef8;
+    border-radius: 6px;
+    cursor: pointer;
+  }
+  .btn {
+    padding: 6px 10px;
+    background: rgba(255, 255, 255, 0.02);
+    border: 1px solid rgba(255, 255, 255, 0.04);
+    color: #e6eef8;
+    border-radius: 6px;
+    cursor: pointer;
+  }
+  .btn:disabled {
+    opacity: 0.45;
+    cursor: not-allowed;
+  }
+  .nav-right {
+    margin-left: auto;
+    display: flex;
+    gap: 12px;
+    align-items: center;
+  }
+  .nav-user {
+    color: #cbd5e1;
+  }
+  .form-field {
+    margin-bottom: 12px;
+  }
+  .input {
+    width: 100%;
+    padding: 8px;
+    box-sizing: border-box;
+  }
+  .error-text {
+    color: #f87171;
+    margin-bottom: 8px;
+  }
+  .login-note {
+    margin-top: 12px;
+    color: #9fb3d9;
+  }
+  .card-title {
+    font-size: 0.9rem;
+    color: #9fb3d9;
+  }
+  .card-value {
+    font-size: 1.6rem;
+    font-weight: 700;
+  }
+  .settings-form {
+    max-width: 520px;
+  }
+  .chart-wrapper {
+    width: 100%;
+    height: 320px;
+  }
+  .col-checkbox {
+    width: 40px;
+  }
+  .selection-label {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+  }
+  .selection-count {
+    color: #9fb3d9;
+  }
+  .assign-controls {
+    margin-left: 16px;
+    display: flex;
+    gap: 8px;
+    align-items: center;
+  }
+
+  /* Login page */
+  .login-box {
+    max-width: 420px;
+    margin: 6vh auto;
+    padding: 20px;
+    background: rgba(255, 255, 255, 0.02);
+    border-radius: 8px;
+    box-shadow: 0 6px 18px rgba(2, 6, 23, 0.3);
+  }
+
   width: 100%;
   box-sizing: border-box;
   min-height: calc(100vh - var(--nav-height));

@@ -14,10 +14,8 @@ export default function Dashboard() {
       <div className="grid-cards">
         {sample.map((s) => (
           <div className="card-item" key={s.id}>
-            <div style={{ fontSize: "0.9rem", color: "#9fb3d9" }}>
-              {s.title}
-            </div>
-            <div style={{ fontSize: "1.6rem", fontWeight: 700 }}>{s.value}</div>
+            <div className="card-title">{s.title}</div>
+            <div className="card-value">{s.value}</div>
           </div>
         ))}
       </div>

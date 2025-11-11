@@ -21,7 +21,7 @@ export default function Reports() {
   return (
     <div>
       <h2>Reports</h2>
-      <div style={{ width: "100%", height: 320 }}>
+      <div className="chart-wrapper">
         <ResponsiveContainer>
           <BarChart data={data}>
             <CartesianGrid strokeDasharray="3 3" />
